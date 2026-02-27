@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>National Beer Die League</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="index.html" class="logo">
+        <span class="logo-pip">⚄</span>
+        <span>NDL</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="rules.html">Rules</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-dice" aria-hidden="true">
+        <span>⚅</span>
+        <span>⚂</span>
+        <span>⚄</span>
+      </div>
+      <h1 class="hero-title">National<br />Beer Die<br />League</h1>
+      <p class="hero-tagline">Huck it. Catch it. Drink up.</p>
+      <div class="hero-ctas">
+        <a href="events.html" class="btn btn-primary">View Events</a>
+        <a href="rules.html" class="btn btn-ghost">How to Play</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">scroll ↓</div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <div class="stats-strip">
+    <div class="stat">
+      <span class="stat-val">2v2</span>
+      <span class="stat-lbl">Teams</span>
+    </div>
+    <span class="stat-sep" aria-hidden="true">⚁</span>
+    <div class="stat">
+      <span class="stat-val">10 ft</span>
+      <span class="stat-lbl">Min Huck Height</span>
+    </div>
+    <span class="stat-sep" aria-hidden="true">⚁</span>
+    <div class="stat">
+      <span class="stat-val">3 pts</span>
+      <span class="stat-lbl">Cup Shot</span>
+    </div>
+    <span class="stat-sep" aria-hidden="true">⚁</span>
+    <div class="stat">
+      <span class="stat-val">1 pt</span>
+      <span class="stat-lbl">Table Hit</span>
+    </div>
+  </div>
+
+  <!-- HOW TO PLAY -->
+  <section class="section how-to-play">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="rules-grid">
+        <div class="rule-card">
+          <span class="rule-die" aria-hidden="true">⚀</span>
+          <h3>Set Up</h3>
+          <p>Two teams of two face off across a long table. Each player has a cup of beer positioned in front of them on their side.</p>
+        </div>
+        <div class="rule-card">
+          <span class="rule-die" aria-hidden="true">⚂</span>
+          <h3>The Huck</h3>
+          <p>Players alternate tossing the die at least 10 feet into the air, aiming for the opponent's half of the table.</p>
+        </div>
+        <div class="rule-card">
+          <span class="rule-die" aria-hidden="true">⚄</span>
+          <h3>Score</h3>
+          <p>Land in a cup for 3 points. Hit the table and let it roll off for 1 point — but don't let them catch it.</p>
+        </div>
+        <div class="rule-card">
+          <span class="rule-die" aria-hidden="true">⚅</span>
+          <h3>Defense</h3>
+          <p>After the die leaves the table, defenders can catch it with one hand to wipe out the point. Stay sharp.</p>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="rules.html" class="btn btn-outline">Full Rulebook →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS TEASER -->
+  <section class="section events-teaser">
+    <div class="container">
+      <h2 class="section-title">Upcoming Events</h2>
+      <div class="event-cards">
+        <div class="event-card">
+          <div class="event-date">
+            <span class="event-month">MAR</span>
+            <span class="event-day">15</span>
+          </div>
+          <div class="event-info">
+            <h3>Spring Classic 2026</h3>
+            <p class="event-meta">Austin, TX &nbsp;·&nbsp; 16 Teams</p>
+            <p class="event-desc">The annual season opener. Open bracket — bring your best two-man squad.</p>
+          </div>
+          <a href="event.html" class="btn btn-sm">Details</a>
+        </div>
+        <div class="event-card">
+          <div class="event-date">
+            <span class="event-month">APR</span>
+            <span class="event-day">22</span>
+          </div>
+          <div class="event-info">
+            <h3>The Invitational</h3>
+            <p class="event-meta">Denver, CO &nbsp;·&nbsp; 32 Teams</p>
+            <p class="event-desc">Invite-only tournament. Only the top teams from the spring circuit earn a spot.</p>
+          </div>
+          <a href="event.html" class="btn btn-sm">Details</a>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="events.html" class="btn btn-outline">All Events →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-pip">⚄</span>
+        <span>NDL</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="rules.html">Rules</a>
+      </nav>
+      <p class="footer-legal">© 2026 National Beer Die League &nbsp;·&nbsp; Drink responsibly. Must be 21+.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
